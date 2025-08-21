@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Meu layout para a atividade 6</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      display: grid;
+      grid-template-areas:
+        "header header"
+        "menu content"
+        "footer footer";
+      grid-template-columns: 200px 1fr;
+      grid-template-rows: 60px 1fr 50px;
+      height: 100vh;
+    }
+
+    header {
+      grid-area: header;
+      background: #1e3a8a;
+      color: white;
+      display: flex;
+      align-items: center;
+      padding: 0 20px;
+      font-size: 1.5em;
+      position: relative;
+    }
+
+    /* Estrela decorativa no canto superior esquerdo, foi usado um emoji do whats*/
+    header::before {
+      content: "★";
+      margin-right: 10px;
+      color: #facc15;
+    }
+
+    nav {
+      grid-area: menu;
+      background: #111827;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      padding: 10px;
+      margin: 5px 0;
+      text-decoration: none;
+      border-radius: 5px;
+      position: relative;
+    }
+
+    /* Ícone no menu*/
+    nav a::before {
+      content: "➤ ";
+      color: #3b82f6;
+    }
+
+    /* Efeito de area azul ao passar o mouse em cima do ícone*/
+    nav a:hover {
+      background: #2563eb;
+      color: #f9fafb;
+      transform: scale(1.05);
+      transition: 0.3s;
+    }
+
+    main {
+      grid-area: content;
+      padding: 20px;
+      background: #f9fafb;
+    }
+
+    footer {
+      grid-area: footer;
+      background: #1e293b;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9em;
+      position: relative;
+    }
+
+    /* Decoração do rodapé*/
+    footer::after {
+      content: " © 2025";
+      margin-left: 10px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    
+  </header>
+
+  <nav>
+    <a href="#">Início</a>
+    <a href="#">Sobre</a>
+    <a href="#">Serviços</a>
+    <a href="#">Contato</a>
+  </nav>
+
+  <main>
+    <h1>Bem-vindo!</h1>
+    <p>Layout com cabeçalho, menu lateral, conteúdo e rodapé</p>
+  </main>
+
+  <footer>
+    Usado grid-area no rodapé
+  </footer>
+</body>
+</html>
